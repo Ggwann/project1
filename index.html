@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Josjis - Nikmatnya Kopi Asli Nusantara</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Konfigurasi Tema Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        kopi: {
+                            50: '#fdfaf6',
+                            100: '#f7f0e4',
+                            200: '#e1cca9',
+                            300: '#cba86e',
+                            400: '#b58433',
+                            500: '#9e621d',
+                            600: '#8c5016',
+                            700: '#6f3d10',
+                            800: '#522b0a',
+                            900: '#361c05',
+                            950: '#1d0e02',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght=0,400;0,650;0,700;1,400&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-kopi-50 text-kopi-950 antialiased">
+
+    <!-- ========================================== -->
+    <!-- NAVIGASI                                   -->
+    <!-- ========================================== -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-extrabold font-serif tracking-wider text-kopi-800 flex items-center gap-2">
+                        <i class="fa-solid fa-mug-hot text-kopi-600"></i> COFFEE JOSJIS
+                    </span>
+                </div>
+                
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#beranda" class="text-kopi-900 hover:text-kopi-600 px-3 py-2 text-sm font-medium transition-colors">Beranda</a>
+                    <a href="#tentang" class="text-kopi-900 hover:text-kopi-600 px-3 py-2 text-sm font-medium transition-colors">Tentang Kami</a>
+                    <a href="#menu" class="text-kopi-900 hover:text-kopi-600 px-3 py-2 text-sm font-medium transition-colors">Menu</a>
+                    <a href="#galeri" class="text-kopi-900 hover:text-kopi-600 px-3 py-2 text-sm font-medium transition-colors">Galeri</a>
+                    <a href="#testimoni" class="text-kopi-900 hover:text-kopi-600 px-3 py-2 text-sm font-medium transition-colors">Testimoni</a>
+                    <a href="#kontak" class="text-kopi-900 hover:text-kopi-600 px-3 py-2 text-sm font-medium transition-colors">Kontak</a>
+                </div>
+
+                <!-- Tombol Navigasi Mobile -->
+                <div class="md:hidden">
+                    <button id="tombol-menu" class="text-kopi-900 hover:text-kopi-600 focus:outline-none p-2" aria-label="Buka Menu">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="menu-mobile" class="hidden md:hidden bg-white border-t border-kopi-100 px-4 pt-2 pb-6 space-y-2 shadow-inner">
+            <a href="#beranda" class="block text-kopi-900 hover:text-kopi-600 py-2 text-base font-medium transition-colors">Beranda</a>
+            <a href="#tentang" class="block text-kopi-900 hover:text-kopi-600 py-2 text-base font-medium transition-colors">Tentang Kami</a>
+            <a href="#menu" class="block text-kopi-900 hover:text-kopi-600 py-2 text-base font-medium transition-colors">Menu</a>
+            <a href="#galeri" class="block text-kopi-900 hover:text-kopi-600 py-2 text-base font-medium transition-colors">Galeri</a>
+            <a href="#testimoni" class="block text-kopi-900 hover:text-kopi-600 py-2 text-base font-medium transition-colors">Testimoni</a>
+            <a href="#kontak" class="block text-kopi-900 hover:text-kopi-600 py-2 text-base font-medium transition-colors">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- HERO SECTION                               -->
+    <!-- ========================================== -->
+    <header id="beranda" class="relative pt-20 overflow-hidden bg-kopi-900 text-white min-h-[90vh] flex items-center">
+        <!-- Background Pattern & Overlay -->
+        <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#e1cca9_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-kopi-955 via-kopi-900/80 to-transparent"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 grid md:grid-cols-2 gap-12 items-center z-10">
+            <div class="space-y-6">
+                <span class="inline-block bg-kopi-800/80 text-kopi-200 text-xs uppercase tracking-widest px-4 py-2 rounded-full border border-kopi-700/50">
+                    Sejak Tahun 2026
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold leading-tight">
+                    Rasakan Aroma <br><span class="text-kopi-300">Kopi Asli</span> Nusantara
+                </h1>
+                <p class="text-kopi-100 text-base sm:text-lg max-w-md leading-relaxed">
+                    Setiap cangkir Coffee Josjis membawa cerita dari petani lokal. Dipanggang dengan cinta untuk menciptakan cita rasa autentik.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <a href="#menu" class="bg-kopi-400 hover:bg-kopi-500 text-white font-semibold px-8 py-4 rounded-xl shadow-lg hover:shadow-kopi-500/20 transition-all text-center">
+                        Lihat Menu Kami
+                    </a>
+                    <a href="#tentang" class="border border-white/30 hover:bg-white/10 text-white font-semibold px-8 py-4 rounded-xl transition-all text-center">
+                        Pelajari Kisah Kami
+                    </a>
+                </div>
+            </div>
+            <div class="relative flex justify-center">
+                <!-- Ilustrasi Cangkir Kopi Estetis -->
+                <div class="relative w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-gradient-to-tr from-kopi-800 to-kopi-500 p-8 shadow-2xl flex items-center justify-center animate-[pulse_6s_infinite]">
+                    <div class="w-full h-full rounded-full border-4 border-dashed border-kopi-200/30 flex items-center justify-center">
+                        <i class="fa-solid fa-mug-hot text-white text-[110px] sm:text-[140px] drop-shadow-2xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- TENTANG KAMI                               -->
+    <!-- ========================================== -->
+    <section id="tentang" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="text-kopi-600 font-bold tracking-widest text-sm uppercase">Kisah Kami</div>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-kopi-900 leading-snug">
+                        Dari Kebun Pilihan Langsung ke Cangkir Anda
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        Kami bekerja sama langsung dengan para petani lokal di berbagai penjuru Indonesia. Kami memastikan setiap biji kopi dipanen pada tingkat kematangan terbaik untuk menjaga kualitas rasa alami yang konsisten.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="p-5 bg-kopi-50 rounded-xl border border-kopi-100 shadow-sm">
+                            <div class="text-3xl font-extrabold text-kopi-700 font-serif mb-1">100%</div>
+                            <div class="text-sm font-semibold text-kopi-900">Biji Arabika & Robusta Asli</div>
+                        </div>
+                        <div class="p-5 bg-kopi-50 rounded-xl border border-kopi-100 shadow-sm">
+                            <div class="text-3xl font-extrabold text-kopi-700 font-serif mb-1">20+</div>
+                            <div class="text-sm font-semibold text-kopi-900">Petani Mitra Lokal</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative h-[350px] sm:h-[450px] rounded-2xl bg-kopi-900 flex items-center justify-center overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=800&auto=format&fit=crop" 
+                         alt="Proses Biji Kopi" 
+                         class="absolute inset-0 w-full h-full object-cover opacity-60">
+                    <div class="relative z-10 text-center p-6 text-white bg-kopi-950/40 backdrop-blur-sm rounded-xl m-6 border border-white/10">
+                        <p class="font-serif italic text-lg">"Kualitas rasa sejati lahir dari proses yang jujur."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- MENU PILIHAN                               -->
+    <!-- ========================================== -->
+    <section id="menu" class="py-24 bg-kopi-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-kopi-600 font-bold tracking-widest text-sm uppercase">Menu Pilihan</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-kopi-900 mt-2">Daftar Menu Favorit</h2>
+                <p class="text-gray-600 mt-4">Pilihlah racikan kopi terbaik kami yang dibuat langsung oleh barista profesional.</p>
+                
+                <!-- Filter Kategori -->
+                <div class="flex justify-center gap-2 mt-8 flex-wrap">
+                    <button onclick="saringMenu('semua')" class="tombol-kategori active px-6 py-2.5 rounded-full font-medium text-sm transition-all bg-kopi-600 text-white shadow-md">Semua</button>
+                    <button onclick="saringMenu('klasik')" class="tombol-kategori px-6 py-2.5 rounded-full font-medium text-sm transition-all bg-white text-kopi-800 hover:bg-kopi-100 shadow-sm">Kopi Klasik</button>
+                    <button onclick="saringMenu('spesial')" class="tombol-kategori px-6 py-2.5 rounded-full font-medium text-sm transition-all bg-white text-kopi-800 hover:bg-kopi-100 shadow-sm">Spesial Josjis</button>
+                    <button onclick="saringMenu('non-kopi')" class="tombol-kategori px-6 py-2.5 rounded-full font-medium text-sm transition-all bg-white text-kopi-800 hover:bg-kopi-100 shadow-sm">Non-Kopi</button>
+                </div>
+            </div>
+
+            <!-- Grid Menu -->
+            <div id="grid-menu" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Item 1 -->
+                <div class="item-menu bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition-all border border-kopi-100 group" data-kategori="klasik">
+                    <div class="h-52 w-full bg-kopi-100 rounded-xl mb-5 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1510972527409-cac236c0aa17?q=80&w=600&auto=format&fit=crop" alt="Espresso Double" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-serif font-bold text-xl text-kopi-950">Espresso Double</h3>
+                        <span class="text-kopi-600 font-bold text-lg flex-shrink-0 ml-2">Rp 22.000</span>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">Ekstraksi pekat ganda dari biji kopi arabika pilihan dengan crema tebal.</p>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="item-menu bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition-all border border-kopi-100 group" data-kategori="spesial">
+                    <div class="h-52 w-full bg-kopi-100 rounded-xl mb-5 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600&auto=format&fit=crop" alt="Josjis Brown Sugar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-serif font-bold text-xl text-kopi-950">Josjis Brown Sugar</h3>
+                        <span class="text-kopi-600 font-bold text-lg flex-shrink-0 ml-2">Rp 28.000</span>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">Es kopi susu andalan dengan gula aren alami dan sentuhan krim rahasia.</p>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="item-menu bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition-all border border-kopi-100 group" data-kategori="klasik">
+                    <div class="h-52 w-full bg-kopi-100 rounded-xl mb-5 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?q=80&w=600&auto=format&fit=crop" alt="Cappuccino Hangat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-serif font-bold text-xl text-kopi-950">Cappuccino</h3>
+                        <span class="text-kopi-600 font-bold text-lg flex-shrink-0 ml-2">Rp 26.000</span>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">Keseimbangan sempurna espresso, susu hangat, dan busa susu lembut.</p>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="item-menu bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition-all border border-kopi-100 group" data-kategori="spesial">
+                    <div class="h-52 w-full bg-kopi-100 rounded-xl mb-5 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?q=80&w=600&auto=format&fit=crop" alt="Coconut Coffee Chill" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-serif font-bold text-xl text-kopi-950">Coconut Coffee Chill</h3>
+                        <span class="text-kopi-600 font-bold text-lg flex-shrink-0 ml-2">Rp 30.000</span>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">Kombinasi unik kelapa segar organik dengan espreso dingin yang menyegarkan.</p>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="item-menu bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition-all border border-kopi-100 group" data-kategori="non-kopi">
+                    <div class="h-52 w-full bg-kopi-100 rounded-xl mb-5 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?q=80&w=600&auto=format&fit=crop" alt="Matcha Latte Premium" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-serif font-bold text-xl text-kopi-950">Matcha Latte Premium</h3>
+                        <span class="text-kopi-600 font-bold text-lg flex-shrink-0 ml-2">Rp 28.000</span>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">Teh hijau jepang asli kualitas terbaik yang diseduh bersama susu murni.</p>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="item-menu bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition-all border border-kopi-100 group" data-kategori="non-kopi">
+                    <div class="h-52 w-full bg-kopi-100 rounded-xl mb-5 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=600&auto=format&fit=crop" alt="Artisan Choco Milk" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-serif font-bold text-xl text-kopi-950">Artisan Choco Milk</h3>
+                        <span class="text-kopi-600 font-bold text-lg flex-shrink-0 ml-2">Rp 27.000</span>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">Cokelat murni lokal dengan rasa manis seimbang berpadu gurihnya susu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- GALERI SECTION                             -->
+    <!-- ========================================== -->
+    <section id="galeri" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-kopi-600 font-bold tracking-widest text-sm uppercase">Galeri</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-kopi-900 mt-2">Suasana Coffee Josjis</h2>
+                <p class="text-gray-600 mt-4">Tempat nyaman yang dirancang untuk bekerja, berkumpul, ataupun sekadar bersantai.</p>
+            </div>
+
+            <!-- Grid Foto Estetis -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group relative rounded-2xl overflow-hidden aspect-video bg-kopi-900 shadow-md">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=600&auto=format&fit=crop" alt="Sudut Kerja Nyaman" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-kopi-950/90 via-kopi-950/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white font-medium text-lg tracking-wide">Sudut Kerja Nyaman</span>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden aspect-video bg-kopi-800 shadow-md">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=600&auto=format&fit=crop" alt="Proses Pembuatan Kopi" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-kopi-950/90 via-kopi-950/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white font-medium text-lg tracking-wide">Proses Seduh Manual</span>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden aspect-video bg-kopi-700 shadow-md">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=600&auto=format&fit=crop" alt="Area Outdoor Hijau" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-kopi-950/90 via-kopi-950/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white font-medium text-lg tracking-wide">Area Santai Estetik</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TESTIMONI                                  -->
+    <!-- ========================================== -->
+    <section id="testimoni" class="py-24 bg-kopi-100/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-kopi-600 font-bold tracking-widest text-sm uppercase">Ulasan</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-kopi-900 mt-2">Suara Pelanggan Kami</h2>
+                <p class="text-gray-600 mt-4">Kisah kepuasan dari mereka yang telah menikmati kopi terbaik kami.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testi 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-kopi-100 flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 italic text-sm leading-relaxed">
+                            "Kopi Josjis Brown Sugar rasanya pas banget, tidak terlalu manis. Tempatnya juga sangat tenang untuk fokus kerja remote."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6 pt-6 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-kopi-200 flex items-center justify-center font-bold text-kopi-800 text-sm">AM</div>
+                        <div>
+                            <h4 class="font-bold text-kopi-900 text-sm">Andi Maulana</h4>
+                            <span class="text-xs text-gray-500">Pekerja Remote</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-kopi-100 flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 italic text-sm leading-relaxed">
+                            "Saya sangat menyukai Cappuccino hangat di sini. Busa susunya tebal dan rasa kopinya tetap kuat. Baristanya ramah sekali!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6 pt-6 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-kopi-200 flex items-center justify-center font-bold text-kopi-800 text-sm">SL</div>
+                        <div>
+                            <h4 class="font-bold text-kopi-900 text-sm">Siti Lestari</h4>
+                            <span class="text-xs text-gray-500">Mahasiswa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-kopi-100 flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 italic text-sm leading-relaxed">
+                            "Menemukan kedai kopi yang bekerja sama langsung dengan petani lokal itu luar biasa. Rasanya premium dengan harga bersahabat."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6 pt-6 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-kopi-200 flex items-center justify-center font-bold text-kopi-800 text-sm">BP</div>
+                        <div>
+                            <h4 class="font-bold text-kopi-900 text-sm">Budi Prasetyo</h4>
+                            <span class="text-xs text-gray-500">Pencinta Kopi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- HUBUNGI KAMI                               -->
+    <!-- ========================================== -->
+    <section id="kontak" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Info Kontak -->
+                <div class="space-y-8">
+                    <div>
+                        <span class="text-kopi-600 font-bold tracking-widest text-sm uppercase">Hubungi Kami</span>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-kopi-900 mt-2">Ada Pertanyaan? Hubungi Kami Sekarang</h2>
+                        <p class="text-gray-600 mt-4 leading-relaxed">Kami siap mendengar masukan, pesanan kerja sama bisnis, ataupun reservasi tempat khusus Anda.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-kopi-100 text-kopi-700 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-kopi-900">Alamat Kami</h4>
+                                <p class="text-gray-600 text-sm mt-1 leading-relaxed">Jalan Kopi Nusantara No. 45, Jakarta Selatan, Indonesia</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-kopi-100 text-kopi-700 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-phone text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-kopi-900">Telepon & WhatsApp</h4>
+                                <p class="text-gray-600 text-sm mt-1">+62 812-3456-7890</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-kopi-100 text-kopi-700 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-envelope text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-kopi-900">Surel</h4>
+                                <p class="text-gray-600 text-sm mt-1">halo@coffeejosjis.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulir Kontak -->
+                <div class="bg-kopi-50 p-6 sm:p-8 rounded-3xl border border-kopi-100 shadow-sm">
+                    <form id="form-pesan" class="space-y-6" onsubmit="kirimPesan(event)">
+                        <div>
+                            <label for="nama" class="block text-sm font-semibold text-kopi-950 mb-2">Nama Lengkap</label>
+                            <input type="text" id="nama" required class="w-full px-4 py-3 bg-white border border-kopi-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-kopi-500 focus:border-transparent text-sm transition-all">
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-kopi-950 mb-2">Alamat Email</label>
+                            <input type="email" id="email" required class="w-full px-4 py-3 bg-white border border-kopi-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-kopi-500 focus:border-transparent text-sm transition-all">
+                        </div>
+
+                        <div>
+                            <label for="pesan" class="block text-sm font-semibold text-kopi-950 mb-2">Pesan Anda</label>
+                            <textarea id="pesan" rows="4" required class="w-full px-4 py-3 bg-white border border-kopi-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-kopi-500 focus:border-transparent text-sm transition-all"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-kopi-600 hover:bg-kopi-700 text-white font-semibold py-4 rounded-xl shadow-lg hover:shadow-kopi-600/10 transition-all">
+                            Kirim Pesan Sekarang
+                        </button>
+                    </form>
+
+                    <!-- Pemberitahuan Berhasil -->
+                    <div id="notifikasi-berhasil" class="hidden mt-6 p-4 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-center text-sm font-medium">
+                        Pesan Anda berhasil terkirim! Tim kami akan menghubungi Anda segera.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- FOOTER                                     -->
+    <!-- ========================================== -->
+    <footer class="bg-kopi-950 text-kopi-200 py-16 border-t border-kopi-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-12">
+            <div class="space-y-4">
+                <span class="text-2xl font-extrabold font-serif tracking-wider text-white flex items-center gap-2">
+                    <i class="fa-solid fa-mug-hot text-kopi-400"></i> COFFEE JOSJIS
+                </span>
+                <p class="text-kopi-300 text-sm leading-relaxed">
+                    Menyajikan kehangatan rasa dari biji kopi pilihan langsung ke tangan penikmatnya.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-white text-base mb-4">Tautan Cepat</h4>
+                <ul class="space-y-2 text-sm text-kopi-300">
+                    <li><a href="#beranda" class="hover:text-white transition-colors">Beranda</a></li>
+                    <li><a href="#tentang" class="hover:text-white transition-colors">Tentang Kami</a></li>
+                    <li><a href="#menu" class="hover:text-white transition-colors">Menu Favorit</a></li>
+                    <li><a href="#kontak" class="hover:text-white transition-colors">Hubungi Kami</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-white text-base mb-4">Sosial Media</h4>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-xl bg-kopi-900 hover:bg-kopi-800 text-white flex items-center justify-center transition-colors" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-xl bg-kopi-900 hover:bg-kopi-800 text-white flex items-center justify-center transition-colors" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook text-lg"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-xl bg-kopi-900 hover:bg-kopi-800 text-white flex items-center justify-center transition-colors" aria-label="Tiktok">
+                        <i class="fa-brands fa-tiktok text-lg"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-kopi-900 text-center text-xs text-kopi-400">
+            &copy; 2026 Coffee Josjis. Hak Cipta Dilindungi.
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- JAVASCRIPT INTERAKTIF                      -->
+    <!-- ========================================== -->
+    <script>
+        // DOM Elements
+        const tombolMenu = document.getElementById('tombol-menu');
+        const menuMobile = document.getElementById('menu-mobile');
+        const tautanMobile = document.querySelectorAll('#menu-mobile a');
+
+        // Toggle Menu Mobile
+        tombolMenu.addEventListener('click', () => {
+            menuMobile.classList.toggle('hidden');
+        });
+
+        // Tutup Menu Mobile otomatis saat tautan diklik (UX Improvement)
+        tautanMobile.forEach(tautan => {
+            tautan.addEventListener('click', () => {
+                menuMobile.classList.add('hidden');
+            });
+        });
+
+        // Saring Menu Berdasarkan Kategori
+        function saringMenu(kategori) {
+            const items = document.querySelectorAll('.item-menu');
+            const tombols = document.querySelectorAll('.tombol-kategori');
+
+            // Perbarui warna & style tombol aktif
+            tombols.forEach(tombol => {
+                tombol.classList.remove('bg-kopi-600', 'text-white', 'shadow-md');
+                tombol.classList.add('bg-white', 'text-kopi-800', 'shadow-sm');
+            });
+
+            // Set tombol yang aktif
+            if (event && event.target) {
+                event.target.classList.remove('bg-white', 'text-kopi-800', 'shadow-sm');
+                event.target.classList.add('bg-kopi-600', 'text-white', 'shadow-md');
+            }
+
+            // Tampilkan atau sembunyikan item menu
+            items.forEach(item => {
+                if (kategori === 'semua') {
+                    item.classList.remove('hidden');
+                } else if (item.getAttribute('data-kategori') === kategori) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // Tangani Pengiriman Form Kontak
+        function kirimPesan(event) {
+            event.preventDefault();
+            const nama = document.getElementById('nama').value;
+            const email = document.getElementById('email').value;
+            const pesan = document.getElementById('pesan').value;
+
+            if (nama && email && pesan) {
+                document.getElementById('form-pesan').reset();
+                const notif = document.getElementById('notifikasi-berhasil');
+                notif.classList.remove('hidden');
+                
+                setTimeout(() => {
+                    notif.classList.add('hidden');
+                }, 5000);
+            }
+        }
+    </script>
+</body>
+</html>
